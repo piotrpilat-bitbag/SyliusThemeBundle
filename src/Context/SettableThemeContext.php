@@ -28,4 +28,9 @@ final class SettableThemeContext implements ThemeContextInterface
     {
         return $this->theme;
     }
+
+    public function reset(): void
+    {
+        $this->theme = null;
+    }
 }
